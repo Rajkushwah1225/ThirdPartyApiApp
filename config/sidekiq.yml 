@@ -1,0 +1,6 @@
+:concurrency: 5
+:scheduler:
+  schedule:
+    fetch_users:
+      cron: "0 * * * *" # Runs every hour
+      class: "FetchUsersJob"
